@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #1f2937;
+}
+
+/* THEME COLORS */
+:root {
+  --primary: #c2410c;      /* light orange-red */
+  --secondary: #ea580c;
+  --dark: #1f2937;
+  --light: #fff7ed;        /* very light orange bg */
+}
+
+/* SECTIONS */
+.section {
+  padding: 90px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TITLES */
+.title {
+  font-size: 34px;
+  font-weight: 600;
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+  margin-bottom: 35px;
+}
+
+.title::after {
+  content: "";
+  width: 55%;
+  height: 3px;
+  background: var(--secondary);
+  display: block;
+  margin-top: 8px;
+}
+
+/* TEXT */
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* BUTTON */
+.btn {
+  background: var(--primary);
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  cursor: pointer;
+  border-radius: 30px;
+  font-size: 15px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* FADE ANIMATION */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.9s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* REMOVE HEAVY CARD LOOK */
+.card-hover {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  transition: transform 0.4s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE HOVER (SOFT) */
+.img-hover img {
+  transition: transform 0.6s ease;
+}
+
+.img-hover:hover img {
+  transform: scale(1.06);
+}
